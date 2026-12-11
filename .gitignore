@@ -1,0 +1,12 @@
+bin/
+obj/
+.DS_Store
+__MACOSX/
+.vs/
+.env
+.env.*
+*.user
+*.dll
+*.pdb
+
+
