@@ -1,0 +1,8 @@
+{
+    "variables": {
+        "flores": [
+            {"id": 1, "x": 2, "y": 2, "nectar": 30},
+            {"id": 2, "x": 5, "y": 6, "nectar": 50}
+        ]
+    }
+}

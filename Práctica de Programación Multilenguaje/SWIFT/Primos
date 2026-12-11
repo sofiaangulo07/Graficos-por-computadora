@@ -1,0 +1,18 @@
+print("Ingresa un numero:")
+var numero = Int(readLine()!)!
+
+var resultado = 0
+
+for i in 1...numero {
+
+    if numero % i == 0 {
+        resultado = resultado + 1
+    }
+
+}
+
+if resultado == 2 {
+    print(numero, "es primo")
+} else {
+    print(numero, "no es primo")
+}
