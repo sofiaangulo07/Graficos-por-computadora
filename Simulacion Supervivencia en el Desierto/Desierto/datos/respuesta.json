@@ -1,0 +1,14 @@
+{
+  "estado": "ok",
+  "resultado": {
+    "estres": 100,
+    "supervivencia": 0,
+    "actividad": 0
+  },
+  "visual": {
+    "color": "rojo",
+    "velocidad": 1,
+    "cantidad": 1,
+    "intensidad": 1
+  }
+}

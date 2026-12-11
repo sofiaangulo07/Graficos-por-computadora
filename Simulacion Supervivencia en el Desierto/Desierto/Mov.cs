@@ -1,6 +1,6 @@
 using System.Numerics;
 
-public static class Matematicas
+public static class Mov
 {
     public static Vector2 MoverHacia(
         Vector2 posicion,
@@ -35,12 +35,4 @@ public static class Matematicas
         return new Vector2(x, y);
     }
 
-    public static Vector2 AplicarPunto(float[,] m, Vector2 p)
-    {
-        float x = m[0, 0] * p.X + m[0, 1] * p.Y + m[0, 2];
-
-        float y = m[1, 0] * p.X + m[1, 1] * p.Y + m[1, 2];
-
-        return new Vector2(x, y);
-    }
 }

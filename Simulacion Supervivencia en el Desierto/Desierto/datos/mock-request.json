@@ -1,0 +1,12 @@
+{
+    "escenario": "desierto",
+    "variables": {
+        "temperatura": 45,
+        "humedad": 15,
+        "agua": 20,
+        "sombra": 10,
+        "radiacion_solar": 80,
+        "energia": 60,
+        "resistencia": 40
+    }
+}

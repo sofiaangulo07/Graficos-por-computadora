@@ -492,7 +492,7 @@ public static class Escenario
     static Vector2 Punto(
         Vector2 centro, float x, float y, float angulo)
     {
-        return centro + Matematicas.Rotar(
+        return centro + Mov.Rotar(
             new Vector2(x, y), angulo);
     }
 
